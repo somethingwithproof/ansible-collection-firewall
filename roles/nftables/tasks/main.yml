@@ -7,7 +7,7 @@
     gather_subset: ['!all', '!min', distribution, date_time]
   when: >-
     ansible_facts.os_family is not defined or
-    (nftables_backup | bool and ansible_date_time is not defined)
+    (nftables_backup | bool and ansible_facts.date_time.epoch is not defined)
 
 - name: Ensure nftables package present
   ansible.builtin.package:
@@ -71,7 +71,7 @@
     - name: Backup existing config if present
       ansible.builtin.copy:
         src: "{{ nftables_conf_path }}"
-        dest: "{{ nftables_conf_path }}.backup-{{ ansible_date_time.epoch }}"
+        dest: "{{ nftables_conf_path }}.backup-{{ ansible_facts.date_time.epoch }}"
         remote_src: true
         mode: '0600'
       when:
@@ -94,7 +94,7 @@
   rescue:
     - name: Rollback to backup on failure
       ansible.builtin.copy:
-        src: "{{ nftables_conf_path }}.backup-{{ ansible_date_time.epoch }}"
+        src: "{{ nftables_conf_path }}.backup-{{ ansible_facts.date_time.epoch }}"
         dest: "{{ nftables_conf_path }}"
         remote_src: true
         mode: '0600'
