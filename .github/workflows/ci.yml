@@ -84,6 +84,8 @@ jobs:
         env:
           PY_COLORS: "1"
           ANSIBLE_FORCE_COLOR: "1"
+          # Exercise rollback without top-level fact aliases on both native config paths.
+          ANSIBLE_INJECT_FACT_VARS: ${{ matrix.distro != 'debian13' && matrix.distro != 'rockylinux10' }}
           MOLECULE_DISTRO: ${{ matrix.distro }}
 
   release:
