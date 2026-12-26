@@ -82,7 +82,7 @@ Le README précédent faisait référence à un document de correspondance de co
 
 ## Prise en charge des systèmes d'exploitation
 
-Le backend nftables est testé avec Ansible core 2.21 sur Ubuntu 22.04, 24.04 et 26.04 LTS, Debian 12 et 13, ainsi que Rocky Linux 9 et 10. Utilisez un contrôleur maintenu avec core 2.20 ou ultérieur pour Python 3.14 sur Ubuntu 26.04.
+Le backend nftables est testé avec Ansible core 2.22 sur Ubuntu 22.04, 24.04 et 26.04 LTS, Debian 12 et 13, ainsi que Rocky Linux 9 et 10. Utilisez un contrôleur maintenu avec core 2.20 ou ultérieur pour Python 3.14 sur Ubuntu 26.04.
 
 Molecule vérifie la convergence, une seconde exécution sans changement, le jeu de règles chargé, une règle autorisant SSH sur le port 22, les permissions de configuration et la restauration (rollback) après un échec d'application injecté. Enterprise Linux utilise `/etc/sysconfig/nftables.conf` ; Debian et Ubuntu utilisent `/etc/nftables.conf`. `nftables_conf_path` reste configurable. Configurez le service nftables natif pour charger tout chemin personnalisé avant d'utiliser cette surcharge : le rôle redémarre le service, qui charge sinon son fichier par défaut et peut remplacer le jeu de règles prévu.
 

@@ -82,7 +82,7 @@ ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
 
 ## دعم أنظمة التشغيل
 
-تُختبر الواجهة الخلفية nftables مع Ansible core 2.21 على Ubuntu 22.04 و24.04 و26.04 LTS، وDebian 12 و13، وRocky Linux 9 و10. استخدم عقدة تحكم مدعومة تعمل بإصدار core 2.20 أو أحدث لدعم Python 3.14 في Ubuntu 26.04.
+تُختبر الواجهة الخلفية nftables مع Ansible core 2.22 على Ubuntu 22.04 و24.04 و26.04 LTS، وDebian 12 و13، وRocky Linux 9 و10. استخدم عقدة تحكم مدعومة تعمل بإصدار core 2.20 أو أحدث لدعم Python 3.14 في Ubuntu 26.04.
 
 يتحقق Molecule من التقارب (convergence)، ومن تشغيل ثانٍ دون تغييرات، ومن مجموعة القواعد المحمّلة، وقاعدة السماح لمنفذ SSH رقم 22، وأذونات ملف التهيئة، والتراجع (rollback) بعد حقن فشل في التطبيق. يستخدم Enterprise Linux المسار `/etc/sysconfig/nftables.conf`؛ بينما يستخدم Debian وUbuntu المسار `/etc/nftables.conf`. ويظل المتغير `nftables_conf_path` قابلاً للتهيئة. هيّئ خدمة nftables الأصلية لتحميل أي مسار مخصّص قبل استخدام هذا التجاوز: إذ يعيد الدور تشغيل الخدمة، وإلا فستحمّل ملفها الافتراضي وقد تستبدل مجموعة القواعد المقصودة.
 

@@ -82,7 +82,7 @@ README gara aga zoro aka n'akwụkwọ nkọwa nrubeisi nke na-adịghị na nko
 
 ## Nkwado sistemụ arụmọrụ
 
-A nwalere backend nke nftables na Ansible core 2.21 na Ubuntu 22.04,
+A nwalere backend nke nftables na Ansible core 2.22 na Ubuntu 22.04,
 24.04 na 26.04 LTS, Debian 12 na 13, yana Rocky Linux 9 na 10. Jiri
 controller a na-elekọta nke nwere core 2.20 ma ọ bụ nke ọhụrụ karịa maka Python 3.14 nke Ubuntu 26.04.
 

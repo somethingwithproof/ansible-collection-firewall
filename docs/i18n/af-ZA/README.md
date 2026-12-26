@@ -82,7 +82,7 @@ Die vorige README het verwys na 'n nakomingskarteringsdokument wat nie in hierdi
 
 ## Bedryfstelselondersteuning
 
-Die nftables-agterkant word getoets met Ansible core 2.21 op Ubuntu 22.04,
+Die nftables-agterkant word getoets met Ansible core 2.22 op Ubuntu 22.04,
 24.04 en 26.04 LTS, Debian 12 en 13, en Rocky Linux 9 en 10. Gebruik 'n
 onderhoude beheerder met core 2.20 of nuwer vir Ubuntu 26.04 se Python 3.14.
 

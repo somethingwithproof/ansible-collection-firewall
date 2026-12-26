@@ -82,7 +82,7 @@ Ang mas naunang README ay tumutukoy sa isang dokumento ng pagmamapa ng pagsunod 
 
 ## Suporta sa operating system
 
-Sinubukan ang backend ng nftables gamit ang Ansible core 2.21 sa Ubuntu 22.04,
+Sinubukan ang backend ng nftables gamit ang Ansible core 2.22 sa Ubuntu 22.04,
 24.04 at 26.04 LTS, Debian 12 at 13, at Rocky Linux 9 at 10. Gumamit ng
 pinapanatiling controller na may core 2.20 o mas bago para sa Python 3.14 ng Ubuntu 26.04.
 

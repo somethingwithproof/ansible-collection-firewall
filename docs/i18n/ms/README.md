@@ -82,7 +82,7 @@ README terdahulu merujuk kepada dokumen pemetaan pematuhan yang tidak terdapat d
 
 ## Sokongan sistem pengendalian
 
-Bahagian belakang nftables diuji dengan Ansible core 2.21 pada Ubuntu 22.04, 24.04 dan 26.04 LTS, Debian 12 dan 13, serta Rocky Linux 9 dan 10. Gunakan pengawal yang diselenggara dengan core 2.20 atau lebih baharu untuk Python 3.14 pada Ubuntu 26.04.
+Bahagian belakang nftables diuji dengan Ansible core 2.22 pada Ubuntu 22.04, 24.04 dan 26.04 LTS, Debian 12 dan 13, serta Rocky Linux 9 dan 10. Gunakan pengawal yang diselenggara dengan core 2.20 atau lebih baharu untuk Python 3.14 pada Ubuntu 26.04.
 
 Molecule menyemak penumpuan, larian kedua tanpa perubahan, set peraturan yang dimuatkan, peraturan membenarkan port 22 SSH, kebenaran konfigurasi dan gulung balik selepas kegagalan penerapan yang disuntik. Enterprise Linux menggunakan `/etc/sysconfig/nftables.conf`; Debian dan Ubuntu menggunakan `/etc/nftables.conf`. `nftables_conf_path` kekal boleh dikonfigurasikan. Konfigurasikan perkhidmatan nftables asli untuk memuatkan mana-mana laluan tersuai sebelum menggunakan penggantian tersebut: peranan ini memulakan semula perkhidmatan, yang jika sebaliknya akan memuatkan fail asalnya dan boleh menggantikan set peraturan yang dimaksudkan.
 

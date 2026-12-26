@@ -82,7 +82,7 @@ I-README yangaphambili yayibhekisela kuxwebhu lolungelelwaniso lokuthobela imith
 
 ## Inkxaso yeenkqubo zokusebenza
 
-I-backend ye-nftables ivavanywe nge-Ansible core 2.21 kwi-Ubuntu 22.04,
+I-backend ye-nftables ivavanywe nge-Ansible core 2.22 kwi-Ubuntu 22.04,
 24.04 kunye ne-26.04 LTS, i-Debian 12 kunye ne-13, kunye ne-Rocky Linux 9 kunye ne-10. Sebenzisa
 isilawuli esigcinwayo esine-core 2.20 okanye entsha kwi-Python 3.14 ye-Ubuntu 26.04.
 

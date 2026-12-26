@@ -82,7 +82,7 @@ Das frühere README verwies auf ein Dokument zur Compliance-Zuordnung, das in di
 
 ## Betriebssystemunterstützung
 
-Das nftables-Backend wird mit Ansible Core 2.21 auf Ubuntu 22.04, 24.04 und 26.04 LTS, Debian 12 und 13 sowie Rocky Linux 9 und 10 getestet. Verwenden Sie für Python 3.14 unter Ubuntu 26.04 einen gewarteten Controller mit Core 2.20 oder neuer.
+Das nftables-Backend wird mit Ansible Core 2.22 auf Ubuntu 22.04, 24.04 und 26.04 LTS, Debian 12 und 13 sowie Rocky Linux 9 und 10 getestet. Verwenden Sie für Python 3.14 unter Ubuntu 26.04 einen gewarteten Controller mit Core 2.20 oder neuer.
 
 Molecule prüft die Konvergenz, einen zweiten Durchlauf ohne Änderungen, das geladene Regelwerk, eine SSH-Freigaberegel für Port 22, Konfigurationsberechtigungen sowie das Rollback nach einem gezielt ausgelösten Fehler beim Anwenden. Enterprise Linux verwendet `/etc/sysconfig/nftables.conf`; Debian und Ubuntu verwenden `/etc/nftables.conf`. `nftables_conf_path` bleibt konfigurierbar. Konfigurieren Sie den nativen nftables-Dienst so, dass er einen benutzerdefinierten Pfad lädt, bevor Sie diese Überschreibung nutzen: Die Rolle startet den Dienst neu, der andernfalls seine Standarddatei lädt und das beabsichtigte Regelwerk überschreiben kann.
 

@@ -82,7 +82,7 @@ README tẹ́lẹ̀ tọ́ka sí ìwé ìfiwéra-ìbámu kan tí kò sí nínú 
 
 ## Àtìlẹ́yìn ètò ìṣiṣẹ́
 
-A dán ẹ̀yìn-ètò nftables wò pẹ̀lú Ansible core 2.21 lórí Ubuntu 22.04, 24.04 àti 26.04 LTS, Debian 12 àti 13, àti Rocky Linux 9 àti 10. Lo olùṣàkóso tí a ń tọ́jú pẹ̀lú core 2.20 tàbí ẹ̀yà tuntun jù bẹ́ẹ̀ lọ fún Python 3.14 ti Ubuntu 26.04.
+A dán ẹ̀yìn-ètò nftables wò pẹ̀lú Ansible core 2.22 lórí Ubuntu 22.04, 24.04 àti 26.04 LTS, Debian 12 àti 13, àti Rocky Linux 9 àti 10. Lo olùṣàkóso tí a ń tọ́jú pẹ̀lú core 2.20 tàbí ẹ̀yà tuntun jù bẹ́ẹ̀ lọ fún Python 3.14 ti Ubuntu 26.04.
 
 Molecule máa ń ṣàyẹ̀wò ìpéjọpọ̀, ìṣiṣẹ́ kejì láìsí àyípadà, àkójọ òfin tí a gbé wọlé, òfin ìfàyègba ibùdó SSH 22, àwọn àṣẹ ìṣètò, àti ìpadàsẹ́yìn lẹ́yìn ìkùnà ìmúlò tí a fi sínú rẹ̀ mọ̀ọ́mọ̀. Enterprise Linux ń lo `/etc/sysconfig/nftables.conf`; Debian àti Ubuntu ń lo `/etc/nftables.conf`. `nftables_conf_path` ṣì ṣeé ṣètò. Ṣètò iṣẹ́-ìpèsè nftables abínibí láti gbé ọ̀nà àdáni èyíkéyìí wọlé kí o tó lo àyípadà yẹn: ipa náà máa ń tún iṣẹ́-ìpèsè náà bẹ̀rẹ̀, èyí tí yóò gbé fáìlì àkọ́kọ́ rẹ̀ wọlé bí bẹ́ẹ̀ kọ́, tí ó sì lè rọ́pò àkójọ òfin tí a pinnu.
 

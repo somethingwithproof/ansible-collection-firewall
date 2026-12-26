@@ -82,7 +82,7 @@ README-gii hore wuxuu tixraacay dukumeenti khariidaynta u-hoggaansanaanta ah oo 
 
 ## Taageerada nidaamka hawlgalka
 
-Nidaamka dambe ee nftables waxaa lagu tijaabiyay Ansible core 2.21 oo ku shaqeeya Ubuntu 22.04, 24.04 iyo 26.04 LTS, Debian 12 iyo 13, iyo Rocky Linux 9 iyo 10. Isticmaal koontaroolaha la dayactiro ee leh core 2.20 ama ka cusub si loogu isticmaalo Python 3.14 ee Ubuntu 26.04.
+Nidaamka dambe ee nftables waxaa lagu tijaabiyay Ansible core 2.22 oo ku shaqeeya Ubuntu 22.04, 24.04 iyo 26.04 LTS, Debian 12 iyo 13, iyo Rocky Linux 9 iyo 10. Isticmaal koontaroolaha la dayactiro ee leh core 2.20 ama ka cusub si loogu isticmaalo Python 3.14 ee Ubuntu 26.04.
 
 Molecule wuxuu hubiyaa iswaafaqsanaanta, socodsiin labaad oo aan isbeddel lahayn, xeerarka la raray, xeer oggolaanaya dekedda SSH 22, oggolaanshaha faylka habaynta iyo dib-u-celinta ka dib fashil hirgelin oo si ula kac ah loo geliyay. Enterprise Linux wuxuu isticmaalaa `/etc/sysconfig/nftables.conf`; Debian iyo Ubuntu waxay isticmaalaan `/etc/nftables.conf`. `nftables_conf_path` weli waa la habayn karaa. U habeey adeegga asalka ah ee nftables inuu raro marin kasta oo gaar ah ka hor inta aanad adeegsan beddelkaas: doorku wuxuu dib u bilaabaa adeegga, kaas oo haddii kale raraya faylkiisa caadiga ah isla markaana beddeli kara xeerarka la doonayay.
 

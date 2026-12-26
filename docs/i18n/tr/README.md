@@ -82,7 +82,7 @@ Uzak ana bilgisayarlara uygulamadan önce oluşturulan politikayı bir test ana 
 
 ## İşletim sistemi desteği
 
-nftables arka ucu, Ubuntu 22.04, 24.04 ve 26.04 LTS, Debian 12 ve 13 ile Rocky Linux 9 ve 10 üzerinde Ansible core 2.21 ile test edilmiştir. Ubuntu 26.04'ün Python 3.14 sürümü için core 2.20 veya daha yeni bir sürüme sahip desteklenen bir denetleyici kullanın.
+nftables arka ucu, Ubuntu 22.04, 24.04 ve 26.04 LTS, Debian 12 ve 13 ile Rocky Linux 9 ve 10 üzerinde Ansible core 2.22 ile test edilmiştir. Ubuntu 26.04'ün Python 3.14 sürümü için core 2.20 veya daha yeni bir sürüme sahip desteklenen bir denetleyici kullanın.
 
 Molecule; yakınsamayı, değişiklik olmadan ikinci bir çalıştırmayı, yüklenen kural kümesini, SSH 22 numaralı bağlantı noktası izin kuralını, yapılandırma izinlerini ve enjekte edilmiş bir uygulama hatasının ardından geri almayı kontrol eder. Enterprise Linux `/etc/sysconfig/nftables.conf` yolunu; Debian ve Ubuntu ise `/etc/nftables.conf` yolunu kullanır. `nftables_conf_path` yapılandırılabilir durumdadır. Bu geçersiz kılmayı kullanmadan önce yerel nftables servisini özel yolu yükleyecek şekilde yapılandırın: rol servisi yeniden başlatır; aksi takdirde servis varsayılan dosyasını yükler ve amaçlanan kural kümesinin üzerine yazabilir.
 

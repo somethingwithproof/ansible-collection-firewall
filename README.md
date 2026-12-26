@@ -82,7 +82,7 @@ The earlier README referenced a compliance-mapping document that is not present 
 
 ## Operating-system support
 
-The nftables backend is tested with Ansible core 2.21 on Ubuntu 22.04,
+The nftables backend is tested with Ansible core 2.22 on Ubuntu 22.04,
 24.04 and 26.04 LTS, Debian 12 and 13, and Rocky Linux 9 and 10. Use a
 maintained controller with core 2.20 or newer for Ubuntu 26.04's Python 3.14.
 

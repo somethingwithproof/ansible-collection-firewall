@@ -82,7 +82,7 @@ README ya mbere yavugaga inyandiko ihuza n'ibisabwa n'amategeko itaboneka muri i
 
 ## Sisitemu z'imikorere zishyigikiwe
 
-Backend ya nftables yageragejwe na Ansible core 2.21 kuri Ubuntu 22.04,
+Backend ya nftables yageragejwe na Ansible core 2.22 kuri Ubuntu 22.04,
 24.04 na 26.04 LTS, Debian 12 na 13, na Rocky Linux 9 na 10. Koresha
 umugenzuzi witaweho ufite core 2.20 cyangwa nshya kuri Python 3.14 ya Ubuntu 26.04.
 

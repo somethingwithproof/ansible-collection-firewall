@@ -82,7 +82,7 @@ Den tidigare README-filen hänvisade till ett mappningsdokument för regelefterl
 
 ## Stöd för operativsystem
 
-Backend-implementeringen för nftables är testad med Ansible core 2.21 på Ubuntu 22.04, 24.04 och 26.04 LTS, Debian 12 och 13 samt Rocky Linux 9 och 10. Använd en underhållen kontrollnod med core 2.20 eller senare för Ubuntu 26.04:s Python 3.14.
+Backend-implementeringen för nftables är testad med Ansible core 2.22 på Ubuntu 22.04, 24.04 och 26.04 LTS, Debian 12 och 13 samt Rocky Linux 9 och 10. Använd en underhållen kontrollnod med core 2.20 eller senare för Ubuntu 26.04:s Python 3.14.
 
 Molecule kontrollerar konvergens, en andra körning utan ändringar, den inlästa regeluppsättningen, en tillåtelseregel för SSH-port 22, konfigurationsbehörigheter samt återställning efter ett injicerat tillämpningsfel. Enterprise Linux använder `/etc/sysconfig/nftables.conf`; Debian och Ubuntu använder `/etc/nftables.conf`. `nftables_conf_path` förblir konfigurerbar. Konfigurera den inbyggda nftables-tjänsten att läsa in en anpassad sökväg innan du använder den åsidosättningen: rollen startar om tjänsten, som annars läser in sin standardfil och kan ersätta den avsedda regeluppsättningen.
 

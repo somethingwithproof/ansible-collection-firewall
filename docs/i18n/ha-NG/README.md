@@ -82,7 +82,7 @@ Tsohon README ya ambaci wani kundin taswirar bin ƙa'idoji wanda babu shi a ciki
 
 ## Goyon bayan tsarin aiki
 
-An gwada backend na nftables tare da Ansible core 2.21 a kan Ubuntu 22.04,
+An gwada backend na nftables tare da Ansible core 2.22 a kan Ubuntu 22.04,
 24.04 da 26.04 LTS, Debian 12 da 13, da kuma Rocky Linux 9 da 10. Yi amfani da
 mai sarrafawa (controller) da ake kula da shi mai core 2.20 ko sabo don Python 3.14 na Ubuntu 26.04.
 

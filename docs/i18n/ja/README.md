@@ -82,7 +82,7 @@ ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
 
 ## サポート対象 OS
 
-nftables バックエンドは、Ubuntu 22.04、24.04、26.04 LTS、Debian 12 および 13、Rocky Linux 9 および 10 上で Ansible core 2.21 を用いてテストされています。Ubuntu 26.04 の Python 3.14 に対応するには、保守されている Ansible core 2.20 以降のコントローラーを使用してください。
+nftables バックエンドは、Ubuntu 22.04、24.04、26.04 LTS、Debian 12 および 13、Rocky Linux 9 および 10 上で Ansible core 2.22 を用いてテストされています。Ubuntu 26.04 の Python 3.14 に対応するには、保守されている Ansible core 2.20 以降のコントローラーを使用してください。
 
 Molecule では、収束、変更が発生しない 2 回目の実行、ロードされたルールセット、SSH ポート 22 の許可ルール、設定ファイルのパーミッション、および適用失敗を注入した際のロールバックを検証しています。Enterprise Linux では `/etc/sysconfig/nftables.conf` を、Debian および Ubuntu では `/etc/nftables.conf` を使用します。`nftables_conf_path` は引き続き設定可能です。この上書きを使用する前に、カスタムパスを読み込むようにネイティブの nftables サービスを設定してください。ロールはサービスを再起動するため、設定していない場合は標準ファイルが読み込まれ、意図したルールセットが上書きされる可能性があります。
 

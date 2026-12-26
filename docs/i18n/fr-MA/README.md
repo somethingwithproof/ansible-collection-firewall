@@ -82,7 +82,7 @@ Une version antérieure du README faisait référence à un document de correspo
 
 ## Systèmes d'exploitation pris en charge
 
-Le backend nftables est testé avec Ansible core 2.21 sur Ubuntu 22.04,
+Le backend nftables est testé avec Ansible core 2.22 sur Ubuntu 22.04,
 24.04 et 26.04 LTS, Debian 12 et 13, ainsi que Rocky Linux 9 et 10. Utilisez un
 contrôleur maintenu équipé d'Ansible core 2.20 ou version ultérieure pour Python 3.14 sur Ubuntu 26.04.
 

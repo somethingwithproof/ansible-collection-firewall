@@ -82,7 +82,7 @@ De eerdere README verwees naar een compliance-mappingdocument dat niet aanwezig 
 
 ## Ondersteuning van besturingssystemen
 
-De nftables-backend is getest met Ansible core 2.21 op Ubuntu 22.04, 24.04 en 26.04 LTS, Debian 12 en 13, en Rocky Linux 9 en 10. Gebruik een onderhouden controller met core 2.20 of nieuwer voor Python 3.14 op Ubuntu 26.04.
+De nftables-backend is getest met Ansible core 2.22 op Ubuntu 22.04, 24.04 en 26.04 LTS, Debian 12 en 13, en Rocky Linux 9 en 10. Gebruik een onderhouden controller met core 2.20 of nieuwer voor Python 3.14 op Ubuntu 26.04.
 
 Molecule controleert convergentie, een tweede uitvoering zonder wijzigingen, de geladen regelset, een toegangsregel voor SSH-poort 22, configuratierechten en rollback na een geïnjecteerde toepassingsfout. Enterprise Linux gebruikt `/etc/sysconfig/nftables.conf`; Debian en Ubuntu gebruiken `/etc/nftables.conf`. `nftables_conf_path` blijft configureerbaar. Configureer de native nftables-service om een aangepast pad te laden voordat je die overschrijving gebruikt: de rol herstart de service, die anders het standaardbestand laadt en de beoogde regelset kan vervangen.
 
