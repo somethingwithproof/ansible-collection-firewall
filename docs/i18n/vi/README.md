@@ -82,7 +82,7 @@ Tệp README trước đây có dẫn chiếu đến một tài liệu ánh xạ
 
 ## Hỗ trợ hệ điều hành
 
-Backend nftables được kiểm thử với Ansible core 2.21 trên Ubuntu 22.04, 24.04 và 26.04 LTS, Debian 12 và 13, cùng với Rocky Linux 9 và 10. Hãy sử dụng máy điều khiển còn được bảo trì với core 2.20 trở lên cho Python 3.14 trên Ubuntu 26.04.
+Backend nftables được kiểm thử với Ansible core 2.22 trên Ubuntu 22.04, 24.04 và 26.04 LTS, Debian 12 và 13, cùng với Rocky Linux 9 và 10. Hãy sử dụng máy điều khiển còn được bảo trì với core 2.20 trở lên cho Python 3.14 trên Ubuntu 26.04.
 
 Molecule kiểm tra khả năng hội tụ, lần chạy thứ hai không phát sinh thay đổi, bộ quy tắc đã nạp, quy tắc cho phép SSH cổng 22, quyền truy cập tệp cấu hình và khả năng hoàn tác sau khi chèn lỗi áp dụng. Enterprise Linux sử dụng `/etc/sysconfig/nftables.conf`; Debian và Ubuntu sử dụng `/etc/nftables.conf`. Biến `nftables_conf_path` vẫn có thể tùy chỉnh. Hãy cấu hình dịch vụ nftables gốc để nạp đường dẫn tùy chỉnh trước khi sử dụng giá trị ghi đè đó: vai trò sẽ khởi động lại dịch vụ, và nếu không được cấu hình trước, dịch vụ sẽ nạp tệp mặc định và có thể ghi đè bộ quy tắc mong muốn.
 

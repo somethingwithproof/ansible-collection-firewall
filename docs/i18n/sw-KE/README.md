@@ -82,7 +82,7 @@ README ya awali ilirejelea hati ya ulinganifu wa uzingatiaji ambayo haipo katika
 
 ## Mifumo endeshi inayotumika
 
-Backend ya nftables imejaribiwa na Ansible core 2.21 kwenye Ubuntu 22.04, 24.04 na 26.04 LTS, Debian 12 na 13, na Rocky Linux 9 na 10. Tumia kidhibiti kinachotunzwa chenye core 2.20 au toleo jipya zaidi kwa Python 3.14 ya Ubuntu 26.04.
+Backend ya nftables imejaribiwa na Ansible core 2.22 kwenye Ubuntu 22.04, 24.04 na 26.04 LTS, Debian 12 na 13, na Rocky Linux 9 na 10. Tumia kidhibiti kinachotunzwa chenye core 2.20 au toleo jipya zaidi kwa Python 3.14 ya Ubuntu 26.04.
 
 Molecule hukagua utekelezaji kamili, uendeshaji wa pili bila mabadiliko, seti ya kanuni iliyopakiwa, kanuni ya kuruhusu SSH kwenye mlango 22, ruhusa za usanidi na urejeshaji wa hali ya awali baada ya hitilafu ya utekelezaji iliyoingizwa kwa makusudi. Enterprise Linux hutumia `/etc/sysconfig/nftables.conf`; Debian na Ubuntu hutumia `/etc/nftables.conf`. `nftables_conf_path` bado inaweza kusanidiwa. Sanidi huduma asili ya nftables kupakia njia yoyote maalum kabla ya kutumia mabadiliko hayo: role huanzisha upya huduma hiyo, ambayo vinginevyo hupakia faili yake ya msingi na inaweza kubadilisha seti ya kanuni iliyokusudiwa.
 

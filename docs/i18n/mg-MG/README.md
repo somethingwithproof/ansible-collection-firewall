@@ -82,7 +82,7 @@ Ny README teo aloha dia nanondro antontan-taratasy fampifandraisana fanarahan-da
 
 ## Fanohanana rafitra fiasana
 
-Voatsapa amin'ny Ansible core 2.21 ny backend nftables amin'ny Ubuntu 22.04, 24.04 ary 26.04 LTS, Debian 12 sy 13, ary Rocky Linux 9 sy 10. Mampiasà mpibaiko (controller) voakojakoja misy core 2.20 na vaovao kokoa ho an'ny Python 3.14 an'ny Ubuntu 26.04.
+Voatsapa amin'ny Ansible core 2.22 ny backend nftables amin'ny Ubuntu 22.04, 24.04 ary 26.04 LTS, Debian 12 sy 13, ary Rocky Linux 9 sy 10. Mampiasà mpibaiko (controller) voakojakoja misy core 2.20 na vaovao kokoa ho an'ny Python 3.14 an'ny Ubuntu 26.04.
 
 Manamarina ny fampifanarahana (convergence), fampandehanana fanindroany tsy misy fiovana, ny andian-fitsipika tafiditra, ny fitsipika mamela ny seranana SSH 22, ny alalan'ny rakitra fandrindrana, ary ny fiverenana amin'ny teo aloha (rollback) aorian'ny tsy fahombiazana nampidirina niniana natao ny Molecule. Ny Enterprise Linux dia mampiasa `/etc/sysconfig/nftables.conf`; ny Debian sy Ubuntu dia mampiasa `/etc/nftables.conf`. Azo ovaina hatrany ny `nftables_conf_path`. Rindrio aloha ny tolotra nftables voajanahary mba hampiditra ny lalana namboarina alohan'ny hampiasana izany fanovana izany: averin'ny anjara asa velomina ny tolotra, ka raha tsy izany dia hampiditra ny rakitra fototra izy ary mety hanolo ny andian-fitsipika nokasaina.
 

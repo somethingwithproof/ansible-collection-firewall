@@ -82,7 +82,7 @@ ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
 
 ## የሥርዓተ ክወና ድጋፍ
 
-የnftables ጀርባ አገልግሎት በUbuntu 22.04፣ 24.04 እና 26.04 LTS፣ Debian 12 እና 13፣ እንዲሁም Rocky Linux 9 እና 10 ላይ በAnsible core 2.21 ተፈትሿል። ለUbuntu 26.04 Python 3.14፣ core 2.20 ወይም ከዚያ በላይ ያለው የሚደገፍ ተቆጣጣሪ ይጠቀሙ።
+የnftables ጀርባ አገልግሎት በUbuntu 22.04፣ 24.04 እና 26.04 LTS፣ Debian 12 እና 13፣ እንዲሁም Rocky Linux 9 እና 10 ላይ በAnsible core 2.22 ተፈትሿል። ለUbuntu 26.04 Python 3.14፣ core 2.20 ወይም ከዚያ በላይ ያለው የሚደገፍ ተቆጣጣሪ ይጠቀሙ።
 
 Molecule መጣጣምን፣ ምንም ለውጥ የሌለበትን ሁለተኛ ሩጫ፣ የተጫነውን የሕጎች ስብስብ፣ የSSH ወደብ 22 መፍቀጃ ሕግን፣ የውቅር ፈቃዶችን እና ሆን ተብሎ ከተፈጠረ የመተግበር ብልሽት በኋላ ወደ ቀድሞው መመለስን ይፈትሻል። Enterprise Linux `/etc/sysconfig/nftables.conf`ን ይጠቀማል፤ Debian እና Ubuntu `/etc/nftables.conf`ን ይጠቀማሉ። `nftables_conf_path` ሊዋቀር የሚችል ሆኖ ይቀጥላል። ያንን ተለዋጭ ከመጠቀምዎ በፊት ማንኛውንም ብጁ ዱካ እንዲጭን የነባሩን nftables አገልግሎት ያዋቅሩ፦ ሚናው አገልግሎቱን እንደገና ያስጀምረዋል፣ ይህ ካልሆነ ነባሪ ፋይሉን ይጭናል እና የታሰበውን የሕጎች ስብስብ ሊተካ ይችላል።
 

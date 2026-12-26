@@ -82,7 +82,7 @@ ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
 
 ## תמיכה במערכות הפעלה
 
-המנוע האחורי של nftables נבדק עם Ansible core 2.21 על Ubuntu 22.04, 24.04 ו-26.04 LTS, על Debian 12 ו-13, ועל Rocky Linux 9 ו-10. יש להשתמש בבקר מתוחזק עם core 2.20 ומעלה עבור Python 3.14 של Ubuntu 26.04.
+המנוע האחורי של nftables נבדק עם Ansible core 2.22 על Ubuntu 22.04, 24.04 ו-26.04 LTS, על Debian 12 ו-13, ועל Rocky Linux 9 ו-10. יש להשתמש בבקר מתוחזק עם core 2.20 ומעלה עבור Python 3.14 של Ubuntu 26.04.
 
 Molecule בודק התכנסות, הרצה שנייה ללא שינויים, את סט החוקים שנטען, חוק המאפשר SSH בפורט 22, הרשאות קובצי תצורה וגלילה לאחור (rollback) לאחר כשל החלה יזום. Enterprise Linux משתמש ב-`/etc/sysconfig/nftables.conf`; Debian ו-Ubuntu משתמשות ב-`/etc/nftables.conf`. המשתנה `nftables_conf_path` נשאר ניתן להגדרה. יש להגדיר את שירות nftables המובנה לטעון כל נתיב מותאם אישית לפני שימוש בדריסה זו: התפקיד מפעיל מחדש את השירות, שאחרת יטען את קובץ ברירת המחדל שלו ועלול להחליף את סט החוקים המיועד.
 

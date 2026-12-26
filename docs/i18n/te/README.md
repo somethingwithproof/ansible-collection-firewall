@@ -82,7 +82,7 @@ ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
 
 ## ఆపరేటింగ్ సిస్టమ్ మద్దతు
 
-nftables బ్యాకెండ్ Ansible core 2.21తో Ubuntu 22.04,
+nftables బ్యాకెండ్ Ansible core 2.22తో Ubuntu 22.04,
 24.04 మరియు 26.04 LTS, Debian 12 మరియు 13, మరియు Rocky Linux 9 మరియు 10లో పరీక్షించబడింది.
 Ubuntu 26.04 యొక్క Python 3.14 కోసం core 2.20 లేదా అంతకంటే కొత్త వెర్షన్ ఉన్న మెయింటైన్ చేయబడిన కంట్రోలర్‌ను ఉపయోగించండి.
 

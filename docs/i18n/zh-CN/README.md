@@ -82,7 +82,7 @@ ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
 
 ## 操作系统支持
 
-nftables 后端已在 Ubuntu 22.04、24.04 和 26.04 LTS、Debian 12 和 13 以及 Rocky Linux 9 和 10 上使用 Ansible core 2.21 进行测试。对于 Ubuntu 26.04 的 Python 3.14，请使用带有 core 2.20 或更高版本的受维护控制节点。
+nftables 后端已在 Ubuntu 22.04、24.04 和 26.04 LTS、Debian 12 和 13 以及 Rocky Linux 9 和 10 上使用 Ansible core 2.22 进行测试。对于 Ubuntu 26.04 的 Python 3.14，请使用带有 core 2.20 或更高版本的受维护控制节点。
 
 Molecule 会检查收敛性、无变更的第二次运行、已加载的规则集、SSH 22 端口允许规则、配置文件权限以及注入应用失败后的回滚。Enterprise Linux 使用 `/etc/sysconfig/nftables.conf`；Debian 和 Ubuntu 使用 `/etc/nftables.conf`。`nftables_conf_path` 仍然可配置。在使用此覆盖项之前，请先配置原生 nftables 服务以加载自定义路径：该角色会重启服务，否则服务会加载其默认文件并可能替换预期的规则集。
 

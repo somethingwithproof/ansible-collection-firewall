@@ -82,7 +82,7 @@ I-README yangaphambilini yakhomba idokhumenti yokuhambisana nemithetho engekho k
 
 ## Ukusekelwa kwamasistimu okusebenza
 
-I-backend ye-nftables ihlolwa nge-Ansible core 2.21 ku-Ubuntu 22.04,
+I-backend ye-nftables ihlolwa nge-Ansible core 2.22 ku-Ubuntu 22.04,
 24.04 no-26.04 LTS, i-Debian 12 no-13, kanye ne-Rocky Linux 9 no-10. Sebenzisa
 i-controller enakekelwayo ene-core 2.20 noma entsha nge-Python 3.14 ye-Ubuntu 26.04.
 
