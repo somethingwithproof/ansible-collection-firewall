@@ -36,7 +36,7 @@ Yakha bese ufaka iqoqo usuka kule khophi yekhodi:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Igama lefayela lilandela inguqulo eku-[galaxy.yml](../../../galaxy.yml). Sebenzisa igama lefayela elikhiqizwe ukwakhiwa uma leyo nguqulo ishintsha.

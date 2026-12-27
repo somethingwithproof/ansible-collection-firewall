@@ -36,7 +36,7 @@ Gina kuma girka tarin daga wannan kwafin ma'ajiyar:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Sunan fayil ɗin yana bin sigar da ke cikin [galaxy.yml](../../../galaxy.yml). Yi amfani da sunan fayil ɗin da ginin ya samar idan wannan sigar ta canza.

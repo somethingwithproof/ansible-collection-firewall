@@ -36,7 +36,7 @@ Wubake kandi ushyireho iri tsinda uhereye kuri iyi kopi y'ububiko:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Izina ry'idosiye rikurikiza verisiyo iri muri [galaxy.yml](../../../galaxy.yml). Koresha izina ry'idosiye ryavuye mu iyubakwa niba iyo verisiyo ihindutse.

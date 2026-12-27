@@ -5,7 +5,7 @@
 namespace: thomasvincent
 name: firewall
 description: Enterprise-grade host firewall management (nftables first, iptables legacy, optional firewalld), with safety, rollback, and compliance mapping.
-version: 0.1.0
+version: 1.1.0
 authors:
   - Thomas Vincent
 license:

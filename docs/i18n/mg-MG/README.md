@@ -36,7 +36,7 @@ Amboary ary apetraho ny angona avy amin'ity dika nalaina ity:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Manaraka ny dika ao amin'ny [galaxy.yml](../../../galaxy.yml) ny anaran'ny rakitra. Ampiasao ny anaran'ny rakitra vokarin'ny fanamboarana raha miova izany dika izany.

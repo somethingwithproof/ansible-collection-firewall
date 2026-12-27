@@ -36,7 +36,7 @@
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 ఫైల్ పేరు [galaxy.yml](../../../galaxy.yml)లోని వెర్షన్‌ను అనుసరిస్తుంది. ఆ వెర్షన్ మారితే, బిల్డ్ ద్వారా రూపొందించబడిన ఫైల్ పేరును ఉపయోగించండి.

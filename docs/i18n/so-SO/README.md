@@ -36,7 +36,7 @@ Ka dhis oo ka rakib ururinta nuqulkan kaydka:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Magaca faylku wuxuu raacaa nooca ku jira [galaxy.yml](../../../galaxy.yml). Isticmaal magaca faylka uu dhismuhu soo saaro haddii noocaasi isbeddelo.

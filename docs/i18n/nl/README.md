@@ -36,7 +36,7 @@ Bouw en installeer de collectie vanuit deze checkout:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 De bestandsnaam volgt de versie in [galaxy.yml](../../../galaxy.yml). Gebruik de bestandsnaam die door de build wordt geproduceerd als die versie verandert.

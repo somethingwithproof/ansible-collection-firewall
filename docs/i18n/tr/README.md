@@ -36,7 +36,7 @@ Koleksiyonu bu çalışma kopyasından derleyin ve kurun:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Dosya adı [galaxy.yml](../../../galaxy.yml) dosyasındaki sürümü izler. Bu sürüm değişirse derleme tarafından üretilen dosya adını kullanın.

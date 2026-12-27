@@ -36,7 +36,7 @@
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 اسم الملف بيتبع الإصدار الموجود في [galaxy.yml](../../../galaxy.yml). استخدم اسم الملف اللي طلع من عملية البناء لو الإصدار ده اتغيّر.
