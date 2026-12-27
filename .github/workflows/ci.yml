@@ -30,15 +30,6 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Check that a release tag matches galaxy.yml
-        if: startsWith(github.ref, 'refs/tags/v')
-        run: |
-          version=$(sed -n 's/^version: *//p' galaxy.yml)
-          if [[ "$GITHUB_REF_NAME" != "v$version" ]]; then
-            echo "::error file=galaxy.yml::Tag $GITHUB_REF_NAME does not match galaxy.yml version $version."
-            exit 1
-          fi
-
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
@@ -49,6 +40,15 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --require-hashes --only-binary :all: -r requirements/ci-lint.txt
+
+      - name: Check that a release tag matches galaxy.yml
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          version=$(python -c 'import yaml; print(yaml.safe_load(open("galaxy.yml"))["version"])')
+          if [[ "$GITHUB_REF_NAME" != "v$version" ]]; then
+            echo "::error file=galaxy.yml::Tag $GITHUB_REF_NAME does not match galaxy.yml version $version."
+            exit 1
+          fi
 
       - name: Run yamllint
         run: yamllint .
