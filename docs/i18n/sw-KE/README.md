@@ -36,7 +36,7 @@ Jenga na usakinishe mkusanyiko kutoka nakala hii ya hazina:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Jina la faili hufuata toleo lililo katika [galaxy.yml](../../../galaxy.yml). Tumia jina la faili linalozalishwa na ujenzi iwapo toleo hilo litabadilika.

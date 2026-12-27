@@ -36,7 +36,7 @@ Wuo ma wụnye mkpokọta a site na nkopi koodu a:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Aha faịlụ ahụ na-eso ụdị dị na [galaxy.yml](../../../galaxy.yml). Jiri aha faịlụ nke mwulite ahụ rụpụtara ma ọ bụrụ na ụdị ahụ agbanwee.

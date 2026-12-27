@@ -36,7 +36,7 @@ Bina dan pasang koleksi daripada salinan semak keluar ini:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Nama fail mengikut versi dalam [galaxy.yml](../../../galaxy.yml). Gunakan nama fail yang dihasilkan oleh binaan sekiranya versi tersebut berubah.

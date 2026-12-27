@@ -36,7 +36,7 @@ Kọ àkójọpọ̀ náà kí o sì fi í sórí ẹ̀rọ láti inú àdàkọ
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Orúkọ fáìlì náà tẹ̀lé ẹ̀yà tí ó wà nínú [galaxy.yml](../../../galaxy.yml). Lo orúkọ fáìlì tí ìkọ́lé náà mú jáde bí ẹ̀yà náà bá yípadà.

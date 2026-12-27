@@ -36,7 +36,7 @@ Yakha uze ufake ingqokelela ukusuka kule kope yekhowudi:
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Igama lefayile lilandela inguqulelo ekwi-[galaxy.yml](../../../galaxy.yml). Sebenzisa igama lefayile eliveliswe kulwakhiwo ukuba loo nguqulelo iyatshintsha.

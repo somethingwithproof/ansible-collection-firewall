@@ -36,7 +36,7 @@
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 የፋይሉ ስም በ[galaxy.yml](../../../galaxy.yml) ውስጥ ያለውን ሥሪት ይከተላል። ያ ሥሪት ከተለወጠ በግንባታው የተፈጠረውን የፋይል ስም ይጠቀሙ።

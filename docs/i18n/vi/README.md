@@ -36,7 +36,7 @@ Bộ sưu tập này đóng gói `firewall`, `policy` và `nftables`; chỉ có 
 
 ```bash
 ansible-galaxy collection build
-ansible-galaxy collection install ./thomasvincent-firewall-0.1.0.tar.gz
+ansible-galaxy collection install ./thomasvincent-firewall-1.1.0.tar.gz
 ```
 
 Tên tệp tuân theo phiên bản trong [galaxy.yml](../../../galaxy.yml). Hãy sử dụng tên tệp được tạo ra sau khi đóng gói nếu phiên bản đó thay đổi.
