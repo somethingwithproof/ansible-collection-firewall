@@ -6,6 +6,9 @@ no registered self-hosted runners. PR validation runs once per commit, and main
 pushes retain validation and packaging.
 Passing a collection build is packaging evidence, not firewall acceptance.
 
+Pushing a `v*` tag also runs `CI`, which fails unless the tag is `v` followed by
+the `version` in `galaxy.yml`. Change that version before tagging.
+
 `SonarQube Cloud` supplements these checks. The sources are both roles, workflow
 code, and collection metadata. Molecule files are classified as tests. Generated
 tooling caches and local worktrees are excluded. No runtime coverage percentage

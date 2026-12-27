@@ -7,6 +7,7 @@ name: CI
 'on':
   push:
     branches: [main]
+    tags: ['v*']
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -28,6 +29,15 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+
+      - name: Check that a release tag matches galaxy.yml
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          version=$(sed -n 's/^version: *//p' galaxy.yml)
+          if [[ "$GITHUB_REF_NAME" != "v$version" ]]; then
+            echo "::error file=galaxy.yml::Tag $GITHUB_REF_NAME does not match galaxy.yml version $version."
+            exit 1
+          fi
 
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
